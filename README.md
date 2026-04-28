@@ -1,20 +1,52 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+# OmniVis Video Analyst
+
+### AI Studio prototype for turning educational videos into structured visual transcripts
+
+[![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react&logoColor=111)](#tech-stack)
+[![Vite](https://img.shields.io/badge/Vite-Frontend-646cff?style=for-the-badge&logo=vite&logoColor=fff)](#tech-stack)
+[![Gemini](https://img.shields.io/badge/Gemini-Video_Analysis-f59e0b?style=for-the-badge)](#product-surface)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## Recruiter Quick Scan
 
-View your app in AI Studio: https://ai.studio/apps/7af34d8c-53ab-48d9-b87c-8f15aba33d56
+| Signal | Details |
+|---|---|
+| Product | Browser-based AI tool that uploads a video and generates an educational report |
+| What it demonstrates | Rapid prototyping, Gemini integration, file handling, progress UX, and AI report generation |
+| Differentiator | Futuristic terminal-style interface with logs, progress states, markdown export, and contextual chat |
+| Stack | React, TypeScript, Vite, Gemini API, Lucide React |
 
-## Run Locally
+## Product Surface
 
-**Prerequisites:**  Node.js
+- Upload a local educational video
+- Send the video payload to Gemini for multimodal analysis
+- Generate a structured report with title, summary, detailed notes, topics, and steps
+- View processing logs in a terminal-style panel
+- Ask follow-up questions against the generated video context
+- Download the final report as Markdown
 
+## Quick Start
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+echo "GEMINI_API_KEY=your_key" > .env.local
+npm run dev
+```
+
+## Tech Stack
+
+| Layer | Tooling |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| AI | Google Gemini API |
+| UI | Lucide React, custom futuristic components |
+| Export | Browser-side Markdown file generation |
+
+## Status
+
+Prototype. This repo is useful as a compact demonstration of AI Studio-style iteration and multimodal product exploration.
